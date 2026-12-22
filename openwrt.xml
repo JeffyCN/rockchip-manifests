@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <notice>Your sources have been sync'd successfully.</notice>
+  <remote name="github" fetch="https://github.com/JeffyCN" />
+  <default revision="rockchip-openwrt-25.12" remote="github" sync-j="4" />
+
+  <project name="openwrt" path="openwrt" />
+  <project name="openwrt-packages" path="openwrt/feeds/packages" />
+  <project name="openwrt-video" path="openwrt/feeds/video" />
+</manifest>
