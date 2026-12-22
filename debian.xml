@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <notice>Your sources have been sync'd successfully.</notice>
+  <remote name="github" fetch="https://github.com/JeffyCN" />
+  <default revision="rockchip-debian-trixie" remote="github" sync-j="4" />
+
+  <project name="debian" path="debian" />
+</manifest>
