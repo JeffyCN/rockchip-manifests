@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <notice>Your sources have been sync'd successfully.</notice>
+  <remote name="github" fetch="https://github.com/JeffyCN" />
+  <default revision="rockchip-2026.11" remote="github" sync-j="4" />
+
+  <project name="buildroot" path="buildroot" />
+</manifest>
